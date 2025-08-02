@@ -1,0 +1,76 @@
+
+---
+
+# 📋 Environment Setup Instructions
+
+## Python Version
+
+* **Python version:** `3.10.x`
+  (Ensure Python 3.10 is installed. You can download it from [python.org](https://www.python.org/downloads/release/python-3100/).)
+
+---
+
+## Required Python Packages
+
+Install these essential packages:
+
+```bash
+pip install numpy pandas matplotlib scipy pywt neurokit2 tensorflow
+```
+
+---
+
+## Folder Structure:
+
+Tese_copy/                    # Project root folder
+│
+├── .venv/                    # Virtual environment folder (do NOT commit to Git)
+│
+├── libs/                     # Custom library modules used across scripts
+│
+├── scripts/                  # Main scripts and Jupyter notebooks for data processing, model training, and analysis
+│   ├── beat_by_beat_main_function.py            # Contains main funtion to extract CTI with beat_by_beat logic
+│   └── median_heartbeat_main_function.py        # Contains main funtion to extract CTI with median_heartbeat logic
+│
+├── models/                   # Saved model weights and checkpoints (usually gitignored)
+│
+├── data/                     # .pkl with raw signals
+│
+├── requirements.txt          # List of Python dependencies
+│
+└── README.md                 # Project overview and instructions
+
+
+---
+
+Sure! Here’s a clear README section you can use to explain how to run and use that script you shared:
+
+---
+
+## 🚀 How to Run the Processing Script
+
+---
+
+### 1. **Setup and Initialization**
+
+* Loads the dataset from a pickle file specified by `DATASET_PATH` .
+* Defines the output directory (`OUTPUT_DIR`) where all results will be saved.
+* Data must be passed has a DataFrame with the following column names:     
+    
+    ECG_COLUMN_NAME = 'ECG Signal'  # Updated to match your data
+    PCG_COLUMN_NAME = 'PCG Signal'  # Updated to match your data
+
+* Signals must be passed with the these frequencies: 
+
+    ECG_SAMPLING_FREQ = 500
+    PCG_SAMPLING_FREQ = 1000
+
+
+### 6. **Output**
+
+* After running, the script prints the first few rows of the per-recording CTI summary.
+* All intermediate and final outputs are saved as pickle files in the designated output directory. Remove if necessary.
+
+---
+
+
