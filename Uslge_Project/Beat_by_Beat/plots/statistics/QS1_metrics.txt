@@ -1,0 +1,13 @@
+QS1 Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 83
+MAE: 189.4 ms
+RMSE: 222.8 ms
+R²: -132.1682
+Pearson correlation: 0.1531 (p=0.1671)
+Spearman correlation: 0.1013 (p=0.3622)
+Mann-Whitney U (EF1 vs EF2): statistic=45.0000, p=0.6916
+Mann-Whitney U (EF1 vs EF3): statistic=106.0000, p=1.0000
+Mann-Whitney U (EF2 vs EF3): statistic=801.0000, p=0.2447
+Average event detection rate: nan%

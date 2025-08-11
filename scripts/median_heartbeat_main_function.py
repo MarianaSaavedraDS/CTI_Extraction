@@ -129,7 +129,7 @@ def ctis_from_median_hearbeat(
     if not recording_cti_df.empty:
         print("Merging median RR intervals into the final summary...")
         # Convert the median_rr_dict to a pandas Series for merging
-        median_rr_series = pd.Series(median_rr_dict, name='median_RR_interval_s')
+        median_rr_series = pd.Series(median_rr_dict, name='median_RR_interval')
         median_rr_series.index.name = 'sequence_id'
 
         # Merge the median RR series with the recording_cti_df

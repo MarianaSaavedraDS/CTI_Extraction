@@ -24,7 +24,7 @@ pip install numpy pandas matplotlib scipy pywt neurokit2 tensorflow
 
 Tese_copy/                    # Project root folder
 │
-├── .venv/                    # Virtual environment folder (do NOT commit to Git)
+├── .venv/                    # Virtual environment folder 
 │
 ├── libs/                     # Custom library modules used across scripts
 │

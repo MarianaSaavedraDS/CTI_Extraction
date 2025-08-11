@@ -1,0 +1,13 @@
+S1S2 Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 76
+MAE: 16.7 ms
+RMSE: 23.5 ms
+R²: 0.4809
+Pearson correlation: 0.7875 (p=0.0000)
+Spearman correlation: 0.7354 (p=0.0000)
+Mann-Whitney U (EF1 vs EF2): statistic=nan, p=nan
+Mann-Whitney U (EF1 vs EF3): statistic=nan, p=nan
+Mann-Whitney U (EF2 vs EF3): statistic=488.0000, p=0.2490
+Average event detection rate: nan%

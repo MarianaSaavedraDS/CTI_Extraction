@@ -1,5 +1,9 @@
 # Standard libraries
+
+import sys
 import os
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+
 import pickle
 from pathlib import Path
 from typing import List, Dict, Any
@@ -13,6 +17,8 @@ from libs import unet_utility_lib as utilib
 from libs import unet_post_process as postproc
 from libs import cti_extraction as ctilib
 from libs import medbeat_lib as medbeat
+
+
 
 # ----------------------------
 # Helper Functions
@@ -158,7 +164,7 @@ def ctis_from_beat_by_beat(
     if not recording_cti_df.empty:
         print("Merging median RR intervals into the final summary...")
         # Convert the median_rr_dict to a pandas Series for merging
-        median_rr_series = pd.Series(median_rr_dict, name='median_RR_interval_s')
+        median_rr_series = pd.Series(median_rr_dict, name='median_RR_interval')
         median_rr_series.index.name = 'sequence_id'
 
         # Merge the median RR series with the recording_cti_df
@@ -198,8 +204,8 @@ if __name__ == '__main__':
         # As a placeholder, create a dummy DataFrame to allow the script to run for demonstration
         input_df = pd.DataFrame()
 
-    # To process a subset for debugging, you can slice the DataFrame here:
-    input_df = input_df.iloc[:5].copy()
+    # # To process a subset for debugging, you can slice the DataFrame here:
+    # input_df = input_df.iloc[:5].copy()
 
     # --- Run Main Processing Function ---
     if not input_df.empty:

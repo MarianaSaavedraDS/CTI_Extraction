@@ -1,0 +1,71 @@
+CTI Analysis Summary (all values in milliseconds)
+======================================================================
+
+Total expected CTIs: 2803.6
+Total detected CTIs: 2738
+Overall detection rate: 97.66%
+
+--- QS1 Interval ---
+QS1 Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 83
+MAE: 189.4 ms
+RMSE: 222.8 ms
+R²: -132.1682
+Pearson correlation: 0.1531 (p=0.1671)
+Spearman correlation: 0.1013 (p=0.3622)
+Mann-Whitney U (EF1 vs EF2): statistic=45.0000, p=0.6916
+Mann-Whitney U (EF1 vs EF3): statistic=106.0000, p=1.0000
+Mann-Whitney U (EF2 vs EF3): statistic=801.0000, p=0.2447
+Average event detection rate: nan%
+
+
+--- QS2 Interval ---
+QS2 Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 75
+MAE: 178.4 ms
+RMSE: 216.1 ms
+R²: -33.9816
+Pearson correlation: -0.0748 (p=0.5235)
+Spearman correlation: 0.1151 (p=0.3256)
+Mann-Whitney U (EF1 vs EF2): statistic=58.0000, p=0.4477
+Mann-Whitney U (EF1 vs EF3): statistic=116.0000, p=0.5031
+Mann-Whitney U (EF2 vs EF3): statistic=529.5000, p=0.7869
+Average event detection rate: nan%
+
+
+--- S1S2 Interval ---
+S1S2 Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 63
+MAE: 82.2 ms
+RMSE: 93.2 ms
+R²: -4.9551
+Pearson correlation: 0.1552 (p=0.2245)
+Spearman correlation: 0.0069 (p=0.9574)
+Mann-Whitney U (EF1 vs EF2): statistic=6.0000, p=0.0187
+Mann-Whitney U (EF1 vs EF3): statistic=18.0000, p=0.0094
+Mann-Whitney U (EF2 vs EF3): statistic=374.0000, p=0.4485
+Average event detection rate: nan%
+
+
+--- QT Interval ---
+QT Interval Analysis (all values in milliseconds)
+======================================================================
+
+Number of recordings: 84
+MAE: 30.9 ms
+RMSE: 41.2 ms
+R²: 0.2485
+Pearson correlation: 0.5480 (p=0.0000)
+Spearman correlation: 0.5722 (p=0.0000)
+Mann-Whitney U (EF1 vs EF2): statistic=20.0000, p=0.0523
+Mann-Whitney U (EF1 vs EF3): statistic=61.0000, p=0.1536
+Mann-Whitney U (EF2 vs EF3): statistic=864.5000, p=0.0961
+Average event detection rate: nan%
+
+
